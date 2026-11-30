@@ -2,4 +2,6 @@
 tes 
 
 
-rakha 
+rakha
+
+10
